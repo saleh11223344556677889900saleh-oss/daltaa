@@ -1,0 +1,8 @@
+{
+  "appId": "com.deltaabyan.app",
+  "appName": "دلتا أبين",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

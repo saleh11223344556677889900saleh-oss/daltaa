@@ -1,0 +1,9 @@
+{
+  "appId": "com.deltaabyan.app",
+  "appName": "أكاديمية دلتا أبين الرياضية",
+  "webDir": "www",
+  "server": {
+    "url": "https://saleh11223344556677889900saleh-oss.github.io/daltaa/",
+    "androidScheme": "https"
+  }
+}

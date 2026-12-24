@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "884646631155",
+    "firebase_url": "https://dalta-d4f41-default-rtdb.firebaseio.com",
+    "project_id": "dalta-d4f41",
+    "storage_bucket": "dalta-d4f41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884646631155:android:b9fd20023d4d605dfd0986",
+        "android_client_info": {
+          "package_name": "com.deltaabyan.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "884646631155-5j2n577l3sai5kmves1aufk2a15r043h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASz4JFihigit3ryPaUWROLXBwZFi8CBGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "884646631155-5j2n577l3sai5kmves1aufk2a15r043h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
